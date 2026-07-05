@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# .NET build artifacts
+KinectCapture/bin/
+KinectCapture/obj/
+
+# Скачиваемые вручную по README (большие бинарники, не храним в git)
+installers/
+models/*.pth
+models/*.onnx
+
+# Кэш кадров
+cache/
+
+# Отладочные скриншоты/дампы (не трогает docs/screenshot.png)
+/screenshot*.png
+/test_frame*.png
+*.aiff
+*.wav

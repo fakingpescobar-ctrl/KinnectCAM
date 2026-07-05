@@ -1,0 +1,10 @@
+# PyTorch ставится ОТДЕЛЬНО перед этим файлом — см. README, шаг 5.
+# (версия CUDA-сборки зависит от вашей видеокарты и драйвера)
+
+numpy
+opencv-python
+pyvirtualcam
+pywin32
+PySide6
+basicsr
+realesrgan
